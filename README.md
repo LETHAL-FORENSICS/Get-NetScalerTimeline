@@ -37,7 +37,7 @@ Tested on Windows 11 Pro (x64) with Windows PowerShell 5.1 and PowerShell 7.7.0.
 ## Evidence Collection
 
 > [!IMPORTANT]
-> Collect volatile data first: Generate an NSPPE Core Dump before imaging the NetScaler ([Link](https://support.citrix.com/external/article/CTX207598/how-to-generate-nsppe-core-dump-on-netsc.html)).
+> Collect volatile data first: Generate an NSPPE Core Dump after imaging the NetScaler ([Link](https://support.citrix.com/external/article/CTX207598/how-to-generate-nsppe-core-dump-on-netsc.html)).
 > Generating the NSPPE Core Dump **restarts the NetScaler** and wipes the RAM disk (e.g. `/etc`, `/netscaler`). Collect the live system with a triage script (see tip below) **before** generating the core dump.
 
 > [!WARNING]
